@@ -7,6 +7,7 @@ The README is divided into two parts:
 1. **AGHRI Dataset** — an overview of the dataset, sensing platform, environments, annotations, released structure, and sequence naming convention.
 2. **Dataset Tools** — instructions for using the conversion and preparation utilities in this repository.
 
+- **AGHRI paper:** [Computers and Electronics in Agriculture](https://doi.org/10.1016/j.compag.2026.112705)
 - **AGHRI dataset:** [https://doi.org/10.24385/lincoln.32982638](https://doi.org/10.24385/lincoln.32982638)
 - **AGHRI benchmark repository:** [LCAS/AGHRI-dataset-benchmark](https://github.com/LCAS/AGHRI-dataset-benchmark)
 
@@ -645,3 +646,22 @@ These separate repositories cover additional AGHRI workflows:
 - [Label the AoC Rosbag Data](https://github.com/LCAS/Label-the-AoC-Rosbag-Data) — annotation manual/tutorial.
 - [AGHRI-nuScenes-tools](https://github.com/Prabuddhi-05/AGHRI-nuScenes-tools) — conversion of AGHRI recordings to a nuScenes-style dataset and generation of information PKLs.
 - [AGHRI-BEVFusion](https://github.com/Prabuddhi-05/AGHRI-BEVFusion) — BEVFusion training and evaluation with the converted AGHRI data.
+
+## Citation
+
+If you use the AGHRI dataset, dataset tools, or benchmarks in your research, please cite the [journal paper](https://doi.org/10.1016/j.compag.2026.112705):
+
+```bibtex
+@article{Wariyapperuma_2027,
+  title = {AGHRI: A dataset and benchmark for multimodal robot perception of humans in agricultural and off-road environments},
+  author = {Wariyapperuma, Prabuddhi and Huang, Zhuoling and Vu, Hai and Roque, Ernesto and Sanz, Michel and Kulathunga, Geesara and Soriano, Luis and Arevalo, Tito and Cielniak, Grzegorz and Hanheide, Marc and Bohné, Thomas and Guevara, Leonardo},
+  journal = {Computers and Electronics in Agriculture},
+  volume = {258},
+  pages = {112705},
+  year = {2027},
+  month = feb,
+  doi = {10.1016/j.compag.2026.112705}
+}
+```
+
+For the dataset version and its separate citation, see [Dataset Citation](#dataset-citation).
